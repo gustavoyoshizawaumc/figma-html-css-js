@@ -6,7 +6,6 @@ mobileMenu.addEventListener("click", () => {
   navLinks.classList.toggle("active");
 });
 
-// Fecha o menu ao clicar em um link
 document.querySelectorAll(".nav-links a").forEach((n) =>
   n.addEventListener("click", () => {
     mobileMenu.classList.remove("active");
